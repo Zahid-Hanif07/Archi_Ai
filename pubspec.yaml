@@ -1,0 +1,49 @@
+name: arch_ai_app
+description: AI-powered Architecture App — Design Your Dream Home with AI
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  provider: ^6.1.2
+
+  # ── Animations ──────────────────────────────────────────────────────────────
+  flutter_animate: ^4.5.0
+
+  image_picker: ^1.1.2 
+
+   # ── Map & Location (NO API KEY NEEDED) ─────────────────────────────────────
+  flutter_map: ^6.1.0          # OpenStreetMap widget - Bilkul Free
+  latlong2: ^0.9.0             # Lat/Lng model for flutter_map
+  geolocator: ^11.1.0          # GPS current location
+  http: ^1.2.1                 # Nominatim search API calls
+  flutter_map_cancellable_tile_provider: ^2.0.0  # Better tile loading
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+
+  # Utilities
+  flutter_svg: ^2.0.10+1
+  device_preview: ^1.3.1
+  google_fonts: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+
+
+  assets:
+   # - assets/images/
+   # - assets/fonts/
